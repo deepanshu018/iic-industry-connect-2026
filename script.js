@@ -8,5 +8,5 @@ if (FORM_URL.includes("PASTE_GOOGLE_FORM")) {
 } else {
   window.setTimeout(() => {
     window.location.replace(FORM_URL);
-}, 1200);
+}, 2000);
 }
