@@ -7,7 +7,6 @@ if (FORM_URL.includes("PASTE_GOOGLE_FORM")) {
   statusText.textContent = "Setup pending: add your Google Form link in script.js.";
 } else {
   window.setTimeout(() => {
-    statusText.textContent = "Opening the feedback form…";
-    window.location.href = FORM_URL;
-  }, 3200);
+    window.location.replace(FORM_URL);
+}, 1200);
 }
